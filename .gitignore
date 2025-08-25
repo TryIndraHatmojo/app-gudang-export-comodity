@@ -1,0 +1,4 @@
+/database/
+images/*
+!images/.gitkeep
+!images/no_image.png
